@@ -5,8 +5,8 @@
 
 # Dex2oat
 ifeq ($(TARGET_CPU_VARIANT),cortex-a510)
-    DEX2OAT_TARGET_CPU_VARIANT := cortex-a76
-    DEX2OAT_TARGET_CPU_VARIANT_RUNTIME := cortex-a76
+    override DEX2OAT_TARGET_CPU_VARIANT := cortex-a76
+    override DEX2OAT_TARGET_CPU_VARIANT_RUNTIME := cortex-a76
 endif
 
 ifeq ($(call is-board-platform-in-list,$(QCOM_BOARD_PLATFORMS)),true)
